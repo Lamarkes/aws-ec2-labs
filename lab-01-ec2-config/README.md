@@ -74,6 +74,7 @@ Os comandos acima podem ser obtidos diretamente pela opção Connect disponível
 
 ## Dentro da instância
 ![instancia](images/na-maquina.png)
+
 Ao utilizar os dois comandos no terminal, tenho acesso a instância da EC2 que criei, tendo total liberdade para criar e testar projetos dentro da nuvem.
 
 ### Brincando um pouco na instancia
